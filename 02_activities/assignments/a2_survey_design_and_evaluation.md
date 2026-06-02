@@ -40,30 +40,50 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of my survey is to measure employee satisfaction and identity factors that contribut to this turnover among entry- and lower-level positions. It is intended to assess modifiable workplace factors (management support, compensation, workload, career advancement opportunity, organizational structure, flexibility/support) to help develop retention strategies. To this end, the survery assesses the current state (quantify employee satisfaction across all levels) and investigates the root cause of negative perceptions (categorize the push/pull factors contributing to high turnover rates).
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+My target population is a stratified sample of all current entry- and lower-level employees, as well as employees who have submitted resignation notices or terminated voluntarily within the past month. The sampling frame includes the company's HR records (current employee rosters, termination records), with personal email addresses used as contact information. 
+The sampling unit is the individual employee (or former employee). I would use stratified random sampling (strata defined by employment status, employment duration, department, and job level). The main sampling strategy would be optimal allocation (randomly sampled within stratum) to capture greater variation among recent joiners, recent leavers, high-turnover departments, and currrent employees who have submitted notices.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. What best describes your current employment status with the company?
+(a) Current Employee
+(b) Current Employee - resignation notice submitted
+(c) Former Employee
+2. How long have you been employed by the company?
+(a) <1 month
+(b) 1 to <3 months
+(c) 3 to <6 months
+(d) 6 to <12 months
+(e) 1 to <2 years
+(f) ≥2 years
+For questions 3-7, rate your agreement from 1-5 (1 = Strongly Disagree, 5 = Strongly Agree):
+3. I receive(d) adequate support, communication, and feedback from my manager.
+4. I receive(d) fair compensation and benefits relative to my responsibilities and industry standards.
+5. My workload and job expectations are/were clearly scoped and reasonable.
+6. I perceive(d) opporunities for career growth, promotion, or development at the company.
+7. The company provides the flexibility and work-life support for me to succeed.
+8. Which factor has contributed the most to your decision to stay, consider leaving, or leave the company?
+(a) Compensation/benefits
+(b) Management
+(c) Workload
+(d) Career advancement opportunities
+(e) Organizational structure
+(f) Flexibility and work-life balance
+(g) Work culture
+(h) Other: ()
+9. Current employees: How likely are you to look for another job in the next 6 months?
+Previous employees: How important was each factor from Q8 in your decision to terminate?
+10. What is one change the company should implement to maximize or improve employee satisfaction?
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +91,20 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type - cross-sectional sample survey (stratified by province). Sampling units were telphone numbers linked to addresses, then the individuals within the sampled households.
+2. Sample size - field sample: 50,000. Invitation letters (electronic questionnaire): 40,000. Actual respondent sample: 16,149 respondents (≥15 years old)
+3. Target population - residents of Canada (excluding residents of Yukon, NWT, Nunavut) (≥15 years old)
+4. Sampling frame - landline and cellphone numbers from the Census
+5. Survey mode(s) - electronic questionnaires, computer-assisted telephone interview (CATI). 
+6. Timeline - data was collected from 2018-09-04 to 2018-12-28.
+7. Response rate - 41.9% overall.
+8. Weights - WGHT_PER (person-level weight, to calculate estimates of the number of persons having ≥1 characteristic), and bootstrap weights (design-based variance estimation). Weighted income distribution was also adjusted to match the previous year's Canadian Income Survey (2017) by province. 
+9. Data processing - SSPE (StatCan's generalized processing system). Automatic/manual edits at macro/micro levels with checks for family, consistency, flow.
+10. Cleaning, imputation, etc - Valid-range checks, built-in questionnaire flow edits, and additional edits/checks. Imputation performed: nearest-donor imputation. 
+11. Sources of error - sampling error (variability estimated by bootstrap weights) and non-sampling errors (coverage error, nonresponses, response errors, processing errors)
+12. Limitations, known biases, etc - Comparability to previous estimates because ths survey introduced Internet response options for the first time. Coverage limitations include exclusion of households without telephone numebrs registered within the frame.
+13. Link to documentation and any additional sources used - https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234, https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=4430, 
+
 ```
 
 ## Rubric
